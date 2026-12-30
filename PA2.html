@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Spotlight</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      color: gray;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      width: 220px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .banner {
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar {
+      width: 55px;
+      height: 55px;
+      background: white;
+      border-radius: 50%;
+      line-height: 55px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .info {
+      padding: 15px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 8px 14px;
+      border: 1px solid #ccc;
+      background: #f9f9f9;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>STUDENT SPOTLIGHT</h1>
+  <p class="subtitle">Responsive profile cards</p>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="banner" style="background: #4f6bed;">
+        <div class="avatar" style="color: #4f6bed;">AS</div>
+      </div>
+      <div class="info">
+        <h3>Aadya Singh</h3>
+        <p>Computer Science</p>
+        <button>VIEW PROFILE</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="banner" style="background: #6b7280;">
+        <div class="avatar" style="color: #6b7280;">RK</div>
+      </div>
+      <div class="info">
+        <h3>Rohan Kumar</h3>
+        <p>Information Tech</p>
+        <button>VIEW PROFILE</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="banner" style="background: #8b78c7;">
+        <div class="avatar" style="color: #8b78c7;">PM</div>
+      </div>
+      <div class="info">
+        <h3>Priya Mehta</h3>
+        <p>Data Science</p>
+        <button>VIEW PROFILE</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="banner" style="background: #c96a6b;">
+        <div class="avatar" style="color: #c96a6b;">AV</div>
+      </div>
+      <div class="info">
+        <h3>Aditya Verma</h3>
+        <p>Electronics</p>
+        <button>VIEW PROFILE</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
